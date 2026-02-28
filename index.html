@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Flappy Select</title>
+<style>
+body {
+  margin:0;
+  background:#111;
+  color:white;
+  text-align:center;
+}
+
+#menu {
+  padding-top:50px;
+}
+
+.bird-option {
+  width:70px;
+  height:70px;
+  margin:10px;
+  border-radius:50%;
+  display:inline-block;
+  cursor:pointer;
+}
+
+#bird1 { background: yellow; }
+#bird2 { background: red; }
+#bird3 { background: blue; }
+
+canvas {
+  display:none;
+  background:#70c5ce;
+  margin:auto;
+}
+</style>
+</head>
+<body>
+
+<div id="menu">
+  <h1>Select Your Bird</h1>
+
+  <div id="bird1" class="bird-option" onclick="startGame('yellow')"></div>
+  <div id="bird2" class="bird-option" onclick="startGame('red')"></div>
+  <div id="bird3" class="bird-option" onclick="startGame('blue')"></div>
+</div>
+
+<canvas id="gameCanvas" width="400" height="600"></canvas>
+
+<script>
+let selectedColor = null;
+
+function startGame(color){
+  selectedColor = color;
+  document.getElementById('menu').style.display = 'none';
+  document.getElemen
